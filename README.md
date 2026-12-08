@@ -24,8 +24,4 @@
       <img src="https://cdn.simpleicons.org/docker/8b949e" width="14" height="14" alt="" /> Docker
     </td>
   </tr>
-  <tr>
-    <td><sub><b>GITHUB</b></sub></td>
-    <td><a href="https://github.com/Gmarvis?tab=repositories">135+ public repositories</a></td>
-  </tr>
 </table>
