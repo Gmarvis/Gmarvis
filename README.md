@@ -2,7 +2,7 @@
 
 `Software Engineer`
 
-[Portfolio](https://samgmarvis.site) &nbsp;·&nbsp; [Medium](https://medium.com/@sgmarvis) &nbsp;·&nbsp; [X](https://x.com/sam_gmarvis) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/samgmarvis) &nbsp;·&nbsp; [Email](mailto:sgmarvis@gmail.com)
+[Medium](https://medium.com/@sgmarvis) &nbsp;·&nbsp; [X](https://x.com/sam_gmarvis) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/samgmarvis) &nbsp;·&nbsp; [Email](mailto:sgmarvis@gmail.com)
 
 <br>
 
