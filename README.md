@@ -1,4 +1,4 @@
-# Sam Gmarvis Njong
+# Sam Gmarvis
 
 `Software Engineer`
 
